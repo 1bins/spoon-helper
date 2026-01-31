@@ -15,7 +15,7 @@
     "exceljs": "^4.4.0",
     "file-saver": "^2.0.5",
     "motion": "^12.23.16",
-    "next": "^15.5.7",
+    "next": "15.5.9",
     "react": "^19.1.2",
     "react-datepicker": "^8.7.0",
     "react-dom": "^19.1.2",
